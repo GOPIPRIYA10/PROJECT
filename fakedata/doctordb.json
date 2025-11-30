@@ -3,12 +3,12 @@
         {
             "doc_id": 1,
             "name": "Lee S. Williamson",
-            "specialize": "Cardiology",
+            "specialize": "Psychiatrist",
             "doc_img": "https://i.ibb.co/b6SDFTN/01.jpg"
         },
         {
             "doc_id": 2,
-            "name": "Greg S. Grinstead",
+            "name": "",
             "specialize": "Neurology",
             "doc_img": "https://i.ibb.co/gW26qY2/02.jpg"
         },

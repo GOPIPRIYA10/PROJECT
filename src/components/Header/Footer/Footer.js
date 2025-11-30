@@ -25,7 +25,7 @@ function Copyright(props) {
     return (
         <Typography variant="body2" color="text.secondary" align="center" {...props}>
             {'Developed with 🖤 by '}
-            <strong><a className='text-style' href="https://github.com/Foy5al" target="_blank" rel="noreferrer noopener">Mohammd Foysal</a> </strong>{'Copyright ©'}
+            <strong><a className='text-style' href="https://github.com/Foy5al" target="_blank" rel="noreferrer noopener"> Gopi Priya</a> </strong>{'Copyright ©'}
             {new Date().getFullYear()}
             {'.'}
         </Typography>
@@ -53,7 +53,7 @@ const Footer = () => {
                                             color='primary'
                                             fontSize='large' />
                                     </Avatar>
-                                    Health Haven Hospital
+                                     Wellness Platform
                                 </Typography>
                                 <Divider />
                             </Box>
@@ -64,7 +64,7 @@ const Footer = () => {
                                 spacing={1} >
                                 <Avatar sx={{ mt: 1, bgcolor: pink[500] }}>
                                     <LocationOnIcon />
-                                </Avatar><span>Tejgaon I/A, Dhaka-1208</span>
+                                </Avatar><span>Vijayawada, India</span>
                             </Stack >
 
                             <Stack direction="row"
@@ -74,8 +74,8 @@ const Footer = () => {
                                 <Avatar sx={{ mb: 1, mt: 1, bgcolor: pink[500] }}>
                                     <EmailIcon />
                                 </Avatar>
-                                <a className='text-style' href="mailto:mh.foysal.h@gmail.com">
-                                    mh.foysal.h@gmail.com
+                                <a className='text-style' href="mailto:2400032908@kluniversity.in">
+                                    2400032908@kluniversity.in
                                 </a>
                             </Stack >
 
@@ -86,8 +86,8 @@ const Footer = () => {
                                 <Avatar sx={{ mb: 1, bgcolor: pink[500] }}>
                                     <CallIcon />
                                 </Avatar>
-                                <a className='text-style' href="tel:01680xxx86">
-                                    01680xxx86
+                                <a className='text-style' href="tel:9866554667">
+                                    9866554667npm 
                                 </a>
                             </Stack >
 
@@ -127,8 +127,8 @@ const Footer = () => {
                                 <Avatar sx={{ mb: 1, mt: 1, bgcolor: pink[500] }}>
                                     <FacebookIcon />
                                 </Avatar>
-                                <a className='text-style' href="https://www.facebook.com/iamfoysal.h" target="_blank" rel="noopener noreferrer" >
-                                    Foysal on Facebook
+                                <a className='text-style' href="https://www.facebook.com/gopipriya.h" target="_blank" rel="noopener noreferrer" >
+                                    GopiPriya on Facebook
                                 </a>
                             </Stack >
 
@@ -139,8 +139,8 @@ const Footer = () => {
                                 <Avatar sx={{ mb: 1, bgcolor: pink[500] }}>
                                     <LinkedInIcon />
                                 </Avatar>
-                                <a className='text-style' href="https://www.linkedin.com/in/md-foysal-h/" target="_blank" rel="noopener noreferrer" >
-                                    Foysal on LinkedIn
+                                <a className='text-style' href="https:www.linkedin.com/in/venga-gopi-priya-6528b336a/" target="_blank" rel="noopener noreferrer" >
+                                    GOPIPRIYA on LinkedIn
                                 </a>
                             </Stack >
 
@@ -151,8 +151,8 @@ const Footer = () => {
                                 <Avatar sx={{ mb: 1, bgcolor: pink[500] }}>
                                     <GitHubIcon />
                                 </Avatar>
-                                <a className='text-style' href="https://github.com/Foy5al" target="_blank" rel="noopener noreferrer" >
-                                    Foysal on GitHub
+                                <a className='text-style' href="https://github.com/GOPIPRIYA10" target="_blank" rel="noopener noreferrer" >
+                                    GOPIPRIYA on GitHub
                                 </a>
                             </Stack >
 
